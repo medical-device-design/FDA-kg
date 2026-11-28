@@ -1,4 +1,5 @@
 # Q0b (every graph): records per source dataset and retrieval date
-PREFIX ex: <GRAPH_NS>
-SELECT ?dataset ?retrieved (COUNT(?s) AS ?records) WHERE { ?s ex:sourceDataset ?dataset ; ex:retrievedAt ?retrieved }
+# v0.0.2: provenance uses the shared core vocabulary (the graph's own ex:sourceDataset / ex:retrievedAt are deprecated)
+PREFIX core: <https://bmedesign.org/core/ns/>
+SELECT ?dataset ?retrieved (COUNT(?s) AS ?records) WHERE { ?s core:sourceDataset ?dataset ; core:retrievedAt ?retrieved }
 GROUP BY ?dataset ?retrieved ORDER BY ?dataset

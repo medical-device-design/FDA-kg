@@ -1,4 +1,4 @@
-# Cross-graph: FEI firm node in fda-compliance-kg joined to the drug and biologic establishments that point at it
+# Cross-graph (v0.0.2: Firm IRIs and FEI values padded to 10 digits; core:feiNumber also present): FEI firm node in fda-compliance-kg joined to the drug and biologic establishments that point at it
 PREFIX c: <https://bmedesign.org/fda-compliance-kg/ns/>
 PREFIX d: <https://bmedesign.org/fda-drug-biologic-kg/ns/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>

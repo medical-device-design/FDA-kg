@@ -1,0 +1,8 @@
+# Q0c (every graph, v0.0.2): core identifiers and core classes added by the bmedesign-kg alignment (_core_alignment)
+# fda-substance-kg: core:unii, core:meshId; fda-compliance-kg: core:feiNumber, core:postalCode, core:Organization;
+# fda-drug-biologic-kg and fda-animal-health-kg: core:postalCode. 0 rows in fda-food-cosmetic-kg and fda-tobacco-kg.
+PREFIX core: <https://bmedesign.org/core/ns/>
+SELECT ?term (COUNT(?s) AS ?nodes) WHERE {
+  { ?s ?term ?v . FILTER(?term IN (core:unii, core:meshId, core:feiNumber, core:postalCode)) }
+  UNION { ?s a ?term . FILTER(?term = core:Organization) }
+} GROUP BY ?term ORDER BY ?term
