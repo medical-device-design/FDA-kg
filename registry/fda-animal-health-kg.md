@@ -27,7 +27,7 @@ contacts:
     github: Roche619
     label: "Roche de Guzman"
 ---
-The FDA Animal Health Knowledge Graph publishes the Center for Veterinary Medicine's adverse event reports as linked data: 1,378,854 reports from 1987 to 2026, 149,627,972 triples in release v0.0.2. Every source field is kept, and every report carries its source dataset, report ID, source URL and download date (`core:sourceDataset`, `core:sourceRecordId`, `core:sourceUrl`, `core:retrievedAt`).
+The FDA Animal Health Knowledge Graph publishes the Center for Veterinary Medicine's adverse event reports as linked data: 1,378,854 reports from 1987 to 2026, 149,624,277 triples in release v0.0.2. Every source field is kept, and every report carries its source dataset, report ID, source URL and download date (`core:sourceDataset`, `core:sourceRecordId`, `core:sourceUrl`, `core:retrievedAt`).
 
 **Main class.** `fdavet:AnimalEvent`, IRI `https://bmedesign.org/fda-animal-health-kg/id/animal-event/<unique AER id>` (for example `.../animal-event/usa_usfdacvm_2015_us_048928`). Properties include `fdavet:originalReceiveDate` and `fdavet:onsetDate` (xsd:date), `fdavet:numberOfAnimalsAffected`, `fdavet:numberOfAnimalsTreated`, `fdavet:primaryReporter`, `fdavet:typeOfInformation`, `fdavet:healthAssessmentPriorToExposure` and `fdavet:foreignOrDomestic`.
 

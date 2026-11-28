@@ -27,7 +27,7 @@ contacts:
     github: Roche619
     label: "Roche de Guzman"
 ---
-The FDA Substance Knowledge Graph publishes the U.S. Food and Drug Administration's substance registry as linked data. It is built from two public openFDA datasets: the Global Substance Registration System (GSRS, 167,385 substance records) and the Unique Ingredient Identifier list (UNII, 176,619 identifiers), 54,078,637 triples in release v0.0.2. Every source field is kept, and every record carries its source dataset, record ID, source URL and download date (`core:sourceDataset`, `core:sourceRecordId`, `core:sourceUrl`, `core:retrievedAt`).
+The FDA Substance Knowledge Graph publishes the U.S. Food and Drug Administration's substance registry as linked data. It is built from two public openFDA datasets: the Global Substance Registration System (GSRS, 167,385 substance records) and the Unique Ingredient Identifier list (UNII, 176,619 identifiers), 53,279,978 triples in release v0.0.2. Every source field is kept, and every record carries its source dataset, record ID, source URL and download date (`core:sourceDataset`, `core:sourceRecordId`, `core:sourceUrl`, `core:retrievedAt`).
 
 **Main class.** `fdasub:Substance`, one node per substance. A substance with a UNII has the IRI `https://bmedesign.org/fda-substance-kg/id/unii/<unii in lowercase>`. A GSRS substance without a UNII uses its GSRS UUID: `.../id/gsrs/<uuid>`. Each substance has `rdfs:label` (the GSRS display name), `fdasub:unii`, `fdasub:substanceClass` (chemical, protein, nucleicAcid, polymer, mixture, structurallyDiverse, concept, specifiedSubstanceG1, mention) and the full GSRS record as child nodes.
 

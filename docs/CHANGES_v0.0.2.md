@@ -42,14 +42,16 @@ Release of six graphs: fda-substance-kg, fda-compliance-kg, fda-drug-biologic-kg
 
 ## Size
 
+Triple counts are distinct triples as FRINK publishes them (data, `ontology.ttl` and `void.ttl`; a triple repeated in two files counts once), the same number as `void:triples`. Same data as v0.0.1: the small differences are the additions above, the removals below, and one retrieval date per hub node (fda-drug-biologic-kg drops 404,780 extra `retrievedAt` values that v0.0.1 kept on shared nodes).
+
 | Graph | v0.0.1 triples | v0.0.2 triples |
 |---|---|---|
-| fda-substance-kg | 53,082,763 | 54,078,637 |
-| fda-compliance-kg | 79,548,836 | 82,616,018 |
-| fda-drug-biologic-kg | 55,352,200 | 58,977,711 |
-| fda-food-cosmetic-kg | 7,921,509 | 8,481,045 |
-| fda-animal-health-kg | 148,241,988 | 149,627,972 |
-| fda-tobacco-kg | 424,964 | 425,054 |
+| fda-substance-kg | 53,082,763 | 53,279,978 |
+| fda-compliance-kg | 79,548,836 | 81,246,248 |
+| fda-drug-biologic-kg | 55,352,200 | 54,988,474 |
+| fda-food-cosmetic-kg | 7,921,509 | 7,922,817 |
+| fda-animal-health-kg | 148,241,988 | 149,624,277 |
+| fda-tobacco-kg | 424,964 | 425,493 |
 
 ## Queries and registry pages
 

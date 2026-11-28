@@ -27,7 +27,7 @@ contacts:
     github: Roche619
     label: "Roche de Guzman"
 ---
-The FDA Tobacco Knowledge Graph publishes the Center for Tobacco Products' public datasets as linked data, 425,054 triples in release v0.0.2. Every source field is kept, and every record carries its source dataset, record ID, source URL and download date (`core:sourceDataset`, `core:sourceRecordId`, `core:sourceUrl`, `core:retrievedAt`).
+The FDA Tobacco Knowledge Graph publishes the Center for Tobacco Products' public datasets as linked data, 425,493 triples in release v0.0.2. Every source field is kept, and every record carries its source dataset, record ID, source URL and download date (`core:sourceDataset`, `core:sourceRecordId`, `core:sourceUrl`, `core:retrievedAt`).
 
 **Main classes.**
 - Tobacco marketing orders (1,226 orders, from FDA's published list at https://www.fda.gov/media/112123).

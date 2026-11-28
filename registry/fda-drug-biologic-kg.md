@@ -27,7 +27,7 @@ contacts:
     github: Roche619
     label: "Roche de Guzman"
 ---
-The FDA Drug and Biologic Knowledge Graph publishes the U.S. Food and Drug Administration's drug and biologic approval, listing and marketing data as linked data, 58,977,711 triples in release v0.0.2. Every source field is kept, and every record carries its source dataset, record ID, source URL and download date (`core:sourceDataset`, `core:sourceRecordId`, `core:sourceUrl`, `core:retrievedAt`).
+The FDA Drug and Biologic Knowledge Graph publishes the U.S. Food and Drug Administration's drug and biologic approval, listing and marketing data as linked data, 54,988,474 triples in release v0.0.2. Every source field is kept, and every record carries its source dataset, record ID, source URL and download date (`core:sourceDataset`, `core:sourceRecordId`, `core:sourceUrl`, `core:retrievedAt`).
 
 **The hub is the application.** `fdadrug:DrugApplication`, IRI `https://bmedesign.org/fda-drug-biologic-kg/id/application/<nda|anda|bla><6 digits>` (for example `.../application/nda021234`). Every source that names an application number is normalized to this one IRI, so a query can start from any of them: Drugs@FDA (29,383 applications from openFDA and the Drugs@FDA data files), the NDC Directory (`fdadrug:hasApplication`), the Orange Book, the Purple Book (BLAs), NSDE and drug shortages. About 30,000 distinct application IRIs are referenced in v0.0.1.
 
